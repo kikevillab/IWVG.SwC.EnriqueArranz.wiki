@@ -22,7 +22,7 @@ Para obtener el tag de un usuario, realizaremos una ampliación del metodo getIn
 Ejemplo: "Enrique Arranz, 23" -> EA23
 
 ## 3 - Añadir método slice a DecimalCollection (Cabecera: public void slice(Double i))
-Se eliminara el elemento i, siempre y cuando este contenido en la colección. Para ello haremos uso del método remove, implementado en todas las listas con tipo List.
+Se eliminara el elemento i (donde i se considera el elemento recibido como parámetro, no la posición del array), siempre y cuando este contenido en la colección. Para ello haremos uso del método remove, implementado en todas las listas con tipo List.
 
 ## 4 - Comparar si dos fracciones son equivalentes (Cabecera: public boolean equals(Fraction f))
 Se utilizara el método decimals para comprobar las dos fracciones dadas.
